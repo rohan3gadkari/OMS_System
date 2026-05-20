@@ -1,0 +1,18 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f1f5f9}
+.login-page{display:flex;justify-content:center;align-items:center;height:100vh;background:#0f172a}
+.login-box{background:white;padding:40px;width:400px;border-radius:15px;text-align:center}
+.login-box input{width:100%;padding:12px;margin-top:15px}
+.login-box button{width:100%;padding:12px;margin-top:20px;background:#2563eb;color:white;border:none}
+.topbar{background:#0f172a;color:white;padding:20px;display:flex;justify-content:space-between}
+.layout{display:flex}
+.sidebar{width:250px;background:#1e293b;color:white;min-height:100vh;padding:20px}
+.sidebar ul{list-style:none}
+.sidebar ul li{padding:15px;background:#334155;margin-top:10px;border-radius:10px}
+.tools button,.marks-section button{width:100%;padding:12px;margin-top:10px;background:#2563eb;color:white;border:none;border-radius:10px}
+.main-content{flex:1;padding:20px}
+.student-card,.pdf-section,.marks-section{background:white;padding:20px;border-radius:12px;margin-bottom:20px}
+iframe{width:100%;height:700px;border:none;margin-top:20px}
+.marks-section input{padding:10px;margin:10px}
+.finish-btn{background:green!important}

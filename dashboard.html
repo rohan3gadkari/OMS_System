@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>University OSM Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+<h1>OSM UNIVERSITY SYSTEM</h1>
+<h2>Time: <span id="timer">00:00:00</span></h2>
+<button onclick="logout()">Logout</button>
+</div>
+
+<div class="layout">
+
+<div class="sidebar">
+<h2>Navigation</h2>
+<ul>
+<li>Dashboard</li>
+<li>Upload PDF</li>
+<li>Evaluation</li>
+<li>Results</li>
+</ul>
+
+<div class="tools">
+<button>✔ Tick</button>
+<button>✘ Cross</button>
+<button>🖊 Pen</button>
+<button>⭕ Circle</button>
+<button>↩ Undo</button>
+</div>
+</div>
+
+<div class="main-content">
+
+<div class="student-card">
+<h3>Student Name: Rohan Gadkari</h3>
+<h3>Roll No: 21332</h3>
+</div>
+
+<div class="pdf-section">
+<h2>Upload Answer Sheet</h2>
+<input type="file" id="pdfUpload" accept="application/pdf">
+<iframe id="pdfViewer"></iframe>
+</div>
+
+<div class="marks-section">
+<h2>Marks Entry</h2>
+
+<input type="number" id="q1" placeholder="Q1">
+<input type="number" id="q2" placeholder="Q2">
+<input type="number" id="q3" placeholder="Q3">
+<input type="number" id="q4" placeholder="Q4">
+<input type="number" id="q5" placeholder="Q5">
+
+<button onclick="calculateTotal()">Calculate Total</button>
+
+<h2 id="totalMarks"></h2>
+
+<button class="finish-btn">Finish Evaluation</button>
+
+</div>
+
+</div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
